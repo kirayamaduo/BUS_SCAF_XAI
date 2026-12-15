@@ -1,0 +1,34 @@
+# Datasets and large model binaries (excluded per Data Management Plan)
+data/raw/
+checkpoints/
+*.pth
+*.pt
+*.onnx
+*.zip
+*.7z
+*.tar.gz
+
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local manifests contain absolute paths. Regenerate with data/run_real_audit.py.
+data/splits/
+.idea/
+.vscode/
+.pytest_cache/
+*.log
+.env
+.env.*
+*.key
+*.pem
+~$*
+*.bkp
+
+# Blank module forms and local supervision records
+/logs/

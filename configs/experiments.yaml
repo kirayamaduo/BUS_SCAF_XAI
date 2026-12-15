@@ -1,0 +1,66 @@
+# CHC 6096 Ablation Study Configurations (E1-E6)
+# ResNet-34 backbone held fixed across all six controlled runs.
+
+project:
+  name: "BUS_SCAF_XAI"
+  image_size: 256
+  seed: 42
+  num_folds: 5
+  eta_seg: 0.5
+  focal_gamma: 2.0
+  seg_threshold: 0.5
+  cls_threshold: 0.5
+  cam_threshold: 0.5
+  perturbation_steps: 20
+
+training:
+  optimizer: "AdamW"
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  scheduler: "CosineAnnealingLR"
+  batch_size: 16
+  amp: true
+
+experiments:
+  E1:
+    task_mode: "seg"
+    use_scaf: false
+    use_mask_pooling: false
+    lambda_seg: 1.0
+    lambda_cls: 0.0
+    purpose: "Segmentation-only U-Net baseline"
+  E2:
+    task_mode: "cls"
+    use_scaf: false
+    use_mask_pooling: false
+    lambda_seg: 0.0
+    lambda_cls: 1.0
+    purpose: "Classification-only ResNet-34 baseline"
+  E3:
+    task_mode: "joint"
+    use_scaf: false
+    use_mask_pooling: false
+    lambda_seg: 0.5
+    lambda_cls: 0.5
+    purpose: "Joint multi-task baseline (standard skips + GAP)"
+  E4:
+    task_mode: "joint"
+    use_scaf: true
+    use_mask_pooling: false
+    lambda_seg: 0.5
+    lambda_cls: 0.5
+    purpose: "Isolate parallel SCAF skip gating"
+  E5:
+    task_mode: "joint"
+    use_scaf: false
+    use_mask_pooling: true
+    lambda_seg: 0.5
+    lambda_cls: 0.5
+    purpose: "Isolate differentiable soft-mask pooling"
+  E6:
+    task_mode: "joint"
+    use_scaf: true
+    use_mask_pooling: true
+    lambda_seg: 0.5
+    lambda_cls: 0.5
+    purpose: "Full proposed SCAF + mask-guided pooling model"
