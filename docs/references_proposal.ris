@@ -1,0 +1,338 @@
+TY  - JOUR
+TI  - BUS‐BRA: A breast ultrasound dataset for assessing computer‐aided diagnosis systems
+AU  - Gómez‐Flores, Wilfrido
+AU  - Gregorio‐Calas, Maria Julia
+AU  - Coelho de Albuquerque Pereira, Wagner
+PY  - 2023
+JO  - Medical Physics
+VL  - 51
+IS  - 4
+SP  - 3110–3123
+DO  - 10.1002/mp.16812
+ER  -
+
+TY  - JOUR
+TI  - Dataset of breast ultrasound images
+AU  - Al-Dhabyani, Walid
+AU  - Gomaa, Mohammed
+AU  - Khaled, Hussien
+AU  - Fahmy, Aly
+PY  - 2020
+JO  - Data in Brief
+VL  - 28
+SP  - 104863
+DO  - 10.1016/j.dib.2019.104863
+ER  -
+
+TY  - JOUR
+TI  - SMU-Net: Saliency-Guided Morphology-Aware U-Net for Breast Lesion Segmentation in Ultrasound Image
+AU  - Ning, Zhenyuan
+AU  - Zhong, Shengzhou
+AU  - Feng, Qianjin
+AU  - Chen, Wufan
+AU  - Zhang, Yu
+PY  - 2022
+JO  - IEEE Transactions on Medical Imaging
+VL  - 41
+IS  - 2
+SP  - 476–490
+DO  - 10.1109/tmi.2021.3116087
+ER  -
+
+TY  - CONF
+TI  - SCAF-DG: A Multi-site Medical Image Denoising With A Domain-Generalized Spatial-Channel Attention Fusion
+AU  - Fiasam, Linda Delali
+AU  - Rao, Yunbo
+AU  - Sey, Collins
+AU  - Klugah-Brown, Benjamin
+AU  - Tettey, Obed Nartey
+AU  - Aggrey, Esther Stacy E.B.
+AU  - Agyemang, Isaac Osei
+AU  - Adjei-Mensah, Isaac
+AU  - Yang, Yang
+PY  - 2023
+JO  - 2023 IEEE 6th International Conference on Pattern Recognition and Artificial Intelligence (PRAI)
+SP  - 333–340
+DO  - 10.1109/prai59366.2023.10332061
+ER  -
+
+TY  - JOUR
+TI  - CSCA U-Net: A channel and space compound attention CNN for medical image segmentation
+AU  - Shu, Xin
+AU  - Wang, Jiashu
+AU  - Zhang, Aoping
+AU  - Shi, Jinlong
+AU  - Wu, Xiao-Jun
+PY  - 2024
+JO  - Artificial Intelligence in Medicine
+VL  - 150
+SP  - 102800
+DO  - 10.1016/j.artmed.2024.102800
+ER  -
+
+TY  - JOUR
+TI  - TSCA-Net: Transformer based spatial-channel attention segmentation network for medical images
+AU  - Fu, Yinghua
+AU  - Liu, Junfeng
+AU  - Shi, Jun
+PY  - 2024
+JO  - Computers in Biology and Medicine
+VL  - 170
+SP  - 107938
+DO  - 10.1016/j.compbiomed.2024.107938
+ER  -
+
+TY  - JOUR
+TI  - Multi-Convolutional Channel Residual Spatial Attention U-Net for Industrial and Medical Image Segmentation
+AU  - Chen, Haoyu
+AU  - Kim, Kyungbaek
+PY  - 2024
+JO  - IEEE Access
+VL  - 12
+SP  - 76089–76101
+DO  - 10.1109/access.2024.3405957
+ER  -
+
+TY  - JOUR
+TI  - Multi-task learning for segmentation and classification of breast tumors from ultrasound images
+AU  - He, Qiqi
+AU  - Yang, Qiuju
+AU  - Su, Hang
+AU  - Wang, Yixuan
+PY  - 2024
+JO  - Computers in Biology and Medicine
+VL  - 173
+SP  - 108319
+DO  - 10.1016/j.compbiomed.2024.108319
+ER  -
+
+TY  - JOUR
+TI  - A multi-task framework for breast cancer segmentation and classification in ultrasound imaging
+AU  - Aumente-Maestro, Carlos
+AU  - Díez, Jorge
+AU  - Remeseiro, Beatriz
+PY  - 2025
+JO  - Computer Methods and Programs in Biomedicine
+VL  - 260
+SP  - 108540
+DO  - 10.1016/j.cmpb.2024.108540
+ER  -
+
+TY  - JOUR
+TI  - Automatic joint segmentation and classification of breast ultrasound images via multi-task learning with object contextual attention
+AU  - Lu, Yaling
+AU  - Sun, Fengyuan
+AU  - Wang, Jingyu
+AU  - Yu, Kai
+PY  - 2025
+JO  - Frontiers in Oncology
+VL  - 15
+DO  - 10.3389/fonc.2025.1567577
+ER  -
+
+TY  - JOUR
+TI  - UCapsNet: A Two-Stage Deep Learning Model Using U-Net and Capsule Network for Breast Cancer Segmentation and Classification in Ultrasound Imaging
+AU  - Madhu, Golla
+AU  - Meher Bonasi, Avinash
+AU  - Kautish, Sandeep
+AU  - Almazyad, Abdulaziz S.
+AU  - Mohamed, Ali Wagdy
+AU  - Werner, Frank
+AU  - Hosseinzadeh, Mehdi
+AU  - Shokouhifar, Mohammad
+PY  - 2024
+JO  - Cancers
+VL  - 16
+IS  - 22
+SP  - 3777
+DO  - 10.3390/cancers16223777
+ER  -
+
+TY  - CONF
+TI  - Multi-Task Breast Ultrasound Image Classification and Segmentation Using Swin Transformer and VMamba Models
+AU  - Rodriguez, Julio
+AU  - Huang, Kuan
+AU  - Xu, Meng
+PY  - 2024
+JO  - 2024 7th International Conference on Pattern Recognition and Artificial Intelligence (PRAI)
+SP  - 858–863
+DO  - 10.1109/prai62207.2024.10827729
+ER  -
+
+TY  - JOUR
+TI  - Transformer-Based Explainable Model for Breast Cancer Lesion Segmentation
+AU  - Wang, Huina
+AU  - Wei, Lan
+AU  - Liu, Bo
+AU  - Li, Jianqiang
+AU  - Li, Jinshu
+AU  - Fang, Juan
+AU  - Mooney, Catherine
+PY  - 2025
+JO  - Applied Sciences
+VL  - 15
+IS  - 3
+SP  - 1295
+DO  - 10.3390/app15031295
+ER  -
+
+TY  - JOUR
+TI  - BS-Mamba: A Robust Network for Breast Ultrasound Image Segmentation Using Mamba Architecture
+AU  - Jiao, Jiajia
+AU  - Jiao, Jiao
+AU  - Li, Zhiyu
+PY  - 2025
+JO  - International Journal of Pattern Recognition and Artificial Intelligence
+VL  - 39
+IS  - 15
+DO  - 10.1142/s0218001425400026
+ER  -
+
+TY  - CHAP
+TI  - Vision Mamba for Classification of Breast Ultrasound Images
+AU  - Nasiri-Sarvi, Ali
+AU  - Hosseini, Mahdi S.
+AU  - Rivaz, Hassan
+PY  - 2025
+JO  - Artificial Intelligence and Imaging for Diagnostic and Treatment Challenges in Breast Care
+SP  - 148–158
+DO  - 10.1007/978-3-031-77789-9_15
+ER  -
+
+TY  - JOUR
+TI  - Explainable AI in breast cancer ultrasound imaging: current developments and challenges
+AU  - Hameed, Madiha
+AU  - Sim, Kok Swee
+PY  - 2026
+JO  - Frontiers in Digital Health
+VL  - 8
+DO  - 10.3389/fdgth.2026.1846763
+ER  -
+
+TY  - JOUR
+TI  - Transparency of deep neural networks for medical image analysis: A review of interpretability methods
+AU  - Salahuddin, Zohaib
+AU  - Woodruff, Henry C.
+AU  - Chatterjee, Avishek
+AU  - Lambin, Philippe
+PY  - 2022
+JO  - Computers in Biology and Medicine
+VL  - 140
+SP  - 105111
+DO  - 10.1016/j.compbiomed.2021.105111
+ER  -
+
+TY  - JOUR
+TI  - Leveraging CAM Algorithms for Explaining Medical Semantic Segmentation
+AU  - Rheude, Tillmann
+AU  - Wirtz, Andreas
+AU  - Kuijper, Arjan
+AU  - Wesarg, Stefan
+PY  - 2024
+JO  - Machine Learning for Biomedical Imaging
+VL  - 2024
+IS  - iMIMIC 2023
+SP  - 2089–2102
+DO  - 10.59275/j.melba.2024-ebd3
+ER  -
+
+TY  - CHAP
+TI  - Is Grad-CAM Explainable in Medical Images?
+AU  - Suara, Subhashis
+AU  - Jha, Aayush
+AU  - Sinha, Pratik
+AU  - Sekh, Arif Ahmed
+PY  - 2024
+JO  - Computer Vision and Image Processing
+SP  - 124–135
+DO  - 10.1007/978-3-031-58181-6_11
+ER  -
+
+TY  - JOUR
+TI  - Research on breast tumor segmentation based on the Mamba architecture
+AU  - Wei, Weihao
+AU  - Wu, Jiacheng
+AU  - Shao, Guangming
+PY  - 2025
+JO  - Frontiers in Oncology
+VL  - 15
+DO  - 10.3389/fonc.2025.1672274
+ER  -
+
+TY  - JOUR
+TI  - Advances in attention mechanisms for medical image segmentation
+AU  - Zhang, Jianpeng
+AU  - Chen, Xiaomin
+AU  - Yang, Bing
+AU  - Guan, Qingbiao
+AU  - Chen, Qi
+AU  - Chen, Jian
+AU  - Wu, Qi
+AU  - Xie, Yutong
+AU  - Xia, Yong
+PY  - 2025
+JO  - Computer Science Review
+VL  - 56
+SP  - 100721
+DO  - 10.1016/j.cosrev.2024.100721
+ER  -
+
+TY  - JOUR
+TI  - Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries
+AU  - Bray, Freddie
+AU  - Laversanne, Mathieu
+AU  - Sung, Hyuna
+AU  - Ferlay, Jacques
+AU  - Siegel, Rebecca L.
+AU  - Soerjomataram, Isabelle
+AU  - Jemal, Ahmedin
+PY  - 2024
+JO  - CA: A Cancer Journal for Clinicians
+VL  - 74
+IS  - 3
+SP  - 229–263
+DO  - 10.3322/caac.21834
+ER  -
+
+TY  - CHAP
+TI  - CBAM: Convolutional Block Attention Module
+AU  - Woo, Sanghyun
+AU  - Park, Jongchan
+AU  - Lee, Joon-Young
+AU  - Kweon, In So
+PY  - 2018
+JO  - Computer Vision – ECCV 2018
+SP  - 3–19
+DO  - 10.1007/978-3-030-01234-2_1
+ER  -
+
+TY  - JOUR
+TI  - Focal Loss for Dense Object Detection
+AU  - Lin, Tsung-Yi
+AU  - Goyal, Priya
+AU  - Girshick, Ross
+AU  - He, Kaiming
+AU  - Dollar, Piotr
+PY  - 2020
+JO  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 42
+IS  - 2
+SP  - 318–327
+DO  - 10.1109/tpami.2018.2858826
+ER  -
+
+TY  - JOUR
+TI  - Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization
+AU  - Selvaraju, Ramprasaath R.
+AU  - Cogswell, Michael
+AU  - Das, Abhishek
+AU  - Vedantam, Ramakrishna
+AU  - Parikh, Devi
+AU  - Batra, Dhruv
+PY  - 2019
+JO  - International Journal of Computer Vision
+VL  - 128
+IS  - 2
+SP  - 336–359
+DO  - 10.1007/s11263-019-01228-7
+ER  -

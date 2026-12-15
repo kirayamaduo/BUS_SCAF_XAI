@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net" modified="2026-11-13T14:32:00.000Z" agent="Antigravity" version="24.7.17">
+  <diagram id="report-structure" name="Report Structure">
+    <mxGraphModel dx="1200" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Root Title -->
+        <mxCell id="root" value="Final Project Report Structure" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="455" y="20" width="260" height="44" as="geometry" />
+        </mxCell>
+
+        <!-- Chapter Headers -->
+        <mxCell id="ch1" value="Chapter 1&#xa;Introduction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="30" y="100" width="195" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ch2" value="Chapter 2&#xa;Literature Review" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="255" y="100" width="195" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ch3" value="Chapter 3&#xa;Methodology" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="485" y="100" width="195" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ch4" value="Chapter 4&#xa;Implementation &amp; Results" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="715" y="100" width="195" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ch5" value="Chapter 5&#xa;Conclusion" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="940" y="100" width="195" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Edges Root -> Chapters -->
+        <mxCell id="e_r1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="root" target="ch1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_r2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="root" target="ch2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_r3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="root" target="ch3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_r4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="root" target="ch4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_r5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="root" target="ch5"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Ch1 Sub-items (stacked cleanly with top-to-bottom connectors) -->
+        <mxCell id="c1_1" value="1.1 Background &amp; Motivation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="175" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_2" value="1.2 Project Aim &amp; Objectives" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_3" value="1.3 Scope &amp; Target Audience" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="285" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c1_1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="ch1" target="c1_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c1_2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c1_1" target="c1_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c1_3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c1_2" target="c1_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Ch2 Sub-items -->
+        <mxCell id="c2_1" value="2.1 Fundamental Theories" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="265" y="175" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_2" value="2.2 Attention &amp; Multi-Task Review" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="265" y="230" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_3" value="2.3 XAI &amp; Literature Gaps" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="265" y="285" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2_1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="ch2" target="c2_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c2_2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c2_1" target="c2_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c2_3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c2_2" target="c2_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Ch3 Sub-items -->
+        <mxCell id="c3_1" value="3.1 SCAF-UNet Formulation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="495" y="175" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_2" value="3.2 Mask-Guided Loss &amp; XAI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="495" y="230" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_3" value="3.3 Datasets &amp; Ablation Design" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="495" y="285" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c3_1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="ch3" target="c3_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c3_2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c3_1" target="c3_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c3_3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c3_2" target="c3_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Ch4 Sub-items -->
+        <mxCell id="c4_1" value="4.1 Training &amp; Dual-Task Results" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="725" y="175" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_2" value="4.2 Cross-Dataset &amp; XAI Eval" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="725" y="230" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_3" value="4.3 Risk &amp; Professional Issues" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="725" y="285" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c4_1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="ch4" target="c4_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c4_2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c4_1" target="c4_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c4_3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c4_2" target="c4_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Ch5 Sub-items -->
+        <mxCell id="c5_1" value="5.1 Summary of Achievements" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="950" y="175" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c5_2" value="5.2 Critical Reflection" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="950" y="230" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c5_3" value="5.3 Future Work" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="950" y="285" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c5_1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="ch5" target="c5_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c5_2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c5_1" target="c5_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_c5_3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" edge="1" parent="1" source="c5_2" target="c5_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Bottom Boxes: Gaps & Contributions -->
+        <mxCell id="gaps" value="Research Gaps Addressed&#xa;• Ultrasound speckle noise &amp; blurred tumor margins&#xa;• Feature interference in naive multi-task sharing&#xa;• Background shortcut bias &amp; unverified XAI maps" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="150" y="375" width="380" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="contrib" value="Expected Contributions&#xa;• SCAF skip-connection fusion for noise suppression&#xa;• Mask-guided attention pooling for lesion-focused diagnosis&#xa;• Quantitative XAI faithfulness &amp; cross-dataset validation" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#e6f4ea;strokeColor=#34a853;fontSize=11;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="610" y="375" width="400" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gap" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=block;endFill=1;" edge="1" parent="1" source="c2_3" target="gaps"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_con" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=block;endFill=1;" edge="1" parent="1" source="c3_3" target="contrib"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

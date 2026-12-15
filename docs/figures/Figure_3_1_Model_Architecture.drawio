@@ -1,0 +1,145 @@
+<mxfile host="Electron" agent="Antigravity" pages="1">
+  <diagram name="SCAF-MultiTask-XAI Architecture" id="model-arch">
+    <mxGraphModel dx="1858" dy="1101" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="grp_enc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#f0f4ff;strokeColor=#6c8ebf;dashed=1;fontStyle=1;fontSize=12;fontFamily=Arial;" value="Shared Multi-Scale Encoder" vertex="1">
+          <mxGeometry height="495" width="210" x="210" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="grp_scaf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#fff8e1;strokeColor=#d6b656;dashed=1;fontStyle=1;fontSize=12;fontFamily=Arial;" value="SCAF Skip Connections" vertex="1">
+          <mxGeometry height="330" width="210" x="470" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="grp_dec" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#e8f5e9;strokeColor=#82b366;dashed=1;fontStyle=1;fontSize=12;fontFamily=Arial;" value="Segmentation Decoder Branch" vertex="1">
+          <mxGeometry height="330" width="230" x="730" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="grp_cls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#fce4ec;strokeColor=#b85450;dashed=1;fontStyle=1;fontSize=12;fontFamily=Arial;" value="Mask-Guided Classification Branch" vertex="1">
+          <mxGeometry height="145" width="490" x="470" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="grp_xai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#f3e5f5;strokeColor=#9673a6;dashed=1;fontStyle=1;fontSize=12;fontFamily=Arial;" value="Dual-Level XAI &amp; Supervision" vertex="1">
+          <mxGeometry height="540" width="240" x="1020" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="inp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;fontFamily=Arial;" value="Input BUS Image&#10;(256 × 256 × 1)&#10;+ Speckle Denoising&#10;&amp; Normalization" vertex="1">
+          <mxGeometry height="80" width="140" x="30" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="enc1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;fontFamily=Arial;" value="Encoder Stage 1&#10;(ResNet-34 Block 1, 64)" vertex="1">
+          <mxGeometry height="55" width="170" x="230" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="enc2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;fontFamily=Arial;" value="Encoder Stage 2&#10;(Downsample 2×, 128)" vertex="1">
+          <mxGeometry height="55" width="170" x="230" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="enc3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;fontFamily=Arial;" value="Encoder Stage 3&#10;(Downsample 4×, 256)" vertex="1">
+          <mxGeometry height="55" width="170" x="230" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="bot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;fontFamily=Arial;" value="Bottleneck Features &lt;i&gt;F&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;&lt;br&gt;(Downsample 8×, 512)" vertex="1">
+          <mxGeometry height="60" width="170" x="230" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="scaf1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;fontFamily=Arial;" value="SCAF Module 1&#10;(Channel + Spatial Fusion)" vertex="1">
+          <mxGeometry height="55" width="170" x="490" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="scaf2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;fontFamily=Arial;" value="SCAF Module 2&#10;(Channel + Spatial Fusion)" vertex="1">
+          <mxGeometry height="55" width="170" x="490" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="scaf3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;fontFamily=Arial;" value="SCAF Module 3&#10;(Channel + Spatial Fusion)" vertex="1">
+          <mxGeometry height="55" width="170" x="490" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="dec1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;fontFamily=Arial;" value="Decoder Stage 1 + 1×1 Conv&lt;br&gt;→ Predicted Mask &lt;i&gt;P&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;" vertex="1">
+          <mxGeometry height="55" width="190" x="750" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="dec2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;fontFamily=Arial;" value="Decoder Stage 2&#10;(UpSample + Concat)" vertex="1">
+          <mxGeometry height="55" width="190" x="750" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="dec3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;fontFamily=Arial;" value="Decoder Stage 3&#10;(UpSample + Concat)" vertex="1">
+          <mxGeometry height="55" width="190" x="750" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="mgp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;fontFamily=Arial;" value="Mask-Guided Feature&lt;br&gt;Weighting &amp;amp; Pooling&lt;br&gt;&lt;i&gt;r&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt; = WeightedPool(&lt;i&gt;F&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;, &lt;i&gt;q&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt; + &lt;i&gt;ε&lt;/i&gt;&lt;sub&gt;&lt;i&gt;g&lt;/i&gt;&lt;/sub&gt;)" vertex="1">
+          <mxGeometry height="75" width="210" x="495" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="mlp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;fontFamily=Arial;" value="MLP Classification Head&lt;br&gt;→ Benign / Malignant &lt;i&gt;p&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="750" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="seg_out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontFamily=Arial;" value="&lt;b&gt;Segmentation Output &lt;i&gt;P&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;&lt;/b&gt;&lt;br&gt;Loss: &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;seg&lt;/sub&gt; = &lt;i&gt;η&lt;/i&gt; &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;Dice&lt;/sub&gt; + (1−&lt;i&gt;η&lt;/i&gt;) &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;BCE&lt;/sub&gt;&lt;br&gt;Metrics: Dice, IoU, HD95" vertex="1">
+          <mxGeometry height="68" width="200" x="1040" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="xai_mod" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;fontFamily=Arial;align=left;spacingLeft=10;" value="&lt;b&gt;Explainable AI (XAI) Module&lt;/b&gt;&lt;br&gt;• Dual Grad-CAM (&lt;i&gt;F&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt; &amp;amp; &lt;i&gt;D&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;,2&lt;/sub&gt;)&lt;br&gt;• SCAF Spatial Attention Maps&lt;br&gt;• Localization: EPG &amp;amp; CAM-IoU&lt;br&gt;• Faithfulness: Del/Ins AUC" vertex="1">
+          <mxGeometry height="120" width="200" x="1040" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;fontFamily=Arial;" value="&lt;b&gt;Diagnosis Prediction &lt;i&gt;p&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;&lt;/b&gt;&lt;br&gt;Loss: &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;cls&lt;/sub&gt; = &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;Focal&lt;/sub&gt;&lt;br&gt;Total: &lt;i&gt;L&lt;/i&gt; = &lt;i&gt;λ&lt;/i&gt;&lt;sub&gt;seg&lt;/sub&gt; &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;seg&lt;/sub&gt; + &lt;i&gt;λ&lt;/i&gt;&lt;sub&gt;cls&lt;/sub&gt; &lt;i&gt;L&lt;/i&gt;&lt;sub&gt;cls&lt;/sub&gt;&lt;br&gt;Metrics: Acc, AUC, F1, Sens, Spec" vertex="1">
+          <mxGeometry height="80" width="200" x="1040" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in" edge="1" parent="1" source="inp" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="enc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_e12" edge="1" parent="1" source="enc1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="enc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_e23" edge="1" parent="1" source="enc2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="enc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_e3b" edge="1" parent="1" source="enc3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="bot">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1" edge="1" parent="1" source="enc1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="scaf1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2" edge="1" parent="1" source="enc2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="scaf2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3" edge="1" parent="1" source="enc3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="scaf3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sd1" edge="1" parent="1" source="scaf1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="dec1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sd2" edge="1" parent="1" source="scaf2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="dec2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sd3" edge="1" parent="1" source="scaf3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="dec3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bd3" edge="1" parent="1" source="bot" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=1;exitY=0.25;entryX=0.5;entryY=1;" target="dec3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="445" y="470" />
+              <mxPoint x="445" y="388" />
+              <mxPoint x="845" y="388" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_d32" edge="1" parent="1" source="dec3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="dec2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d21" edge="1" parent="1" source="dec2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="dec1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bm" edge="1" parent="1" source="bot" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" target="mgp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dm" edge="1" parent="1" source="dec1" style="edgeStyle=orthogonalEdgeStyle;dashed=1;strokeColor=#b85450;endArrow=block;endFill=1;fontSize=10;fontFamily=Arial;exitX=1;exitY=0.75;entryX=0.5;entryY=0;html=1;" target="mgp" value="Mask Guidance &lt;i&gt;q&lt;/i&gt;&lt;sub&gt;&lt;i&gt;i&lt;/i&gt;&lt;/sub&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="985" y="133" />
+              <mxPoint x="985" y="410" />
+              <mxPoint x="600" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mm" edge="1" parent="1" source="mgp" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="mlp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_so" edge="1" parent="1" source="dec1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="seg_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_co" edge="1" parent="1" source="mlp" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="cls_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sx" edge="1" parent="1" source="seg_out" style="edgeStyle=orthogonalEdgeStyle;dashed=1;strokeColor=#9673a6;endArrow=block;endFill=1;" target="xai_mod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cx" edge="1" parent="1" source="cls_out" style="edgeStyle=orthogonalEdgeStyle;dashed=1;strokeColor=#9673a6;endArrow=block;endFill=1;" target="xai_mod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>
