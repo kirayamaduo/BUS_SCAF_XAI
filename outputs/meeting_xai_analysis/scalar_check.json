@@ -1,0 +1,130 @@
+[
+  {
+    "model": "E3",
+    "ID": "bus_0007-l",
+    "task": "cls",
+    "method": "gradcam",
+    "max_score_error": 2.4139881134033203e-05,
+    "max_auc_error": 7.285004357981961e-06
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0007-l",
+    "task": "cls",
+    "method": "random_0",
+    "max_score_error": 2.467632293701172e-05,
+    "max_auc_error": 1.3913229850004427e-05
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0007-l",
+    "task": "seg",
+    "method": "gradcam",
+    "max_score_error": 2.3603439331054688e-05,
+    "max_auc_error": 2.281333308928879e-06
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0007-l",
+    "task": "seg",
+    "method": "random_0",
+    "max_score_error": 4.3392181396484375e-05,
+    "max_auc_error": 6.012716767145321e-06
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0849-l",
+    "task": "cls",
+    "method": "gradcam",
+    "max_score_error": 3.2961368560791016e-05,
+    "max_auc_error": 9.8651978532871e-06
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0849-l",
+    "task": "cls",
+    "method": "random_0",
+    "max_score_error": 4.9173831939697266e-05,
+    "max_auc_error": 1.6862371694514877e-05
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0849-l",
+    "task": "seg",
+    "method": "gradcam",
+    "max_score_error": 0.0005209147930145264,
+    "max_auc_error": 8.214207834456033e-05
+  },
+  {
+    "model": "E3",
+    "ID": "bus_0849-l",
+    "task": "seg",
+    "method": "random_0",
+    "max_score_error": 0.00013653188943862915,
+    "max_auc_error": 1.2952658360543268e-05
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0007-l",
+    "task": "cls",
+    "method": "gradcam",
+    "max_score_error": 0.00011646747589111328,
+    "max_auc_error": 4.026045098726172e-05
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0007-l",
+    "task": "cls",
+    "method": "random_0",
+    "max_score_error": 4.881620407104492e-05,
+    "max_auc_error": 4.148251264268765e-06
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0007-l",
+    "task": "seg",
+    "method": "gradcam",
+    "max_score_error": 0.0001035928726196289,
+    "max_auc_error": 1.7034502889146097e-05
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0007-l",
+    "task": "seg",
+    "method": "random_0",
+    "max_score_error": 4.744529724121094e-05,
+    "max_auc_error": 8.712908311281353e-06
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0849-l",
+    "task": "cls",
+    "method": "gradcam",
+    "max_score_error": 0.001147836446762085,
+    "max_auc_error": 0.000173528928144151
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0849-l",
+    "task": "cls",
+    "method": "random_0",
+    "max_score_error": 0.00011661648750305176,
+    "max_auc_error": 3.226881494811096e-05
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0849-l",
+    "task": "seg",
+    "method": "gradcam",
+    "max_score_error": 0.0008077323436737061,
+    "max_auc_error": 0.00029082732071472606
+  },
+  {
+    "model": "E6",
+    "ID": "bus_0849-l",
+    "task": "seg",
+    "method": "random_0",
+    "max_score_error": 0.0008567571640014648,
+    "max_auc_error": 0.000255648482379911
+  }
+]

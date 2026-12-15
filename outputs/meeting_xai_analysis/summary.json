@@ -1,0 +1,521 @@
+{
+  "status": "Exploratory Scratch Fold 1 validation, previously used for checkpoint selection",
+  "initial_analysis_started_local": "2026-12-15T13:19:24+08:00",
+  "sha256": {
+    "busbra_audited_5fold.csv": "9a795f04b38e45c2b94555ddb183add3e2251b950620ef79a88bbde49436aaba",
+    "E3_best.pt": "dcbc49e7b9c5dc3f340c3d94624d641e7d6b33cd2b0035f1f044483ba71b0d9a",
+    "E6_best.pt": "21d85c877c80b9780a24c0803b4f6be37d8244f7bdb91c166a4bd2150df4618a"
+  },
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.11.0+cu126",
+    "torchvision": "0.26.0+cu126",
+    "numpy": "1.23.5",
+    "pandas": "2.0.3",
+    "scipy": "1.10.1",
+    "pillow": "12.1.1",
+    "matplotlib": "3.7.2",
+    "scikit-learn": "1.7.2"
+  },
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "thresholds": {
+    "seg": 0.5,
+    "cls": 0.5,
+    "cam": 0.5
+  },
+  "precision": "FP32",
+  "audit": {
+    "busbra_images": 1875,
+    "patients": 1064,
+    "devices": 4,
+    "leaked_cases": 0,
+    "busi_raw": 629,
+    "busi_unique": 628,
+    "duplicates": [
+      {
+        "pair": [
+          "benign_433.png",
+          "malignant_145.png"
+        ],
+        "md5": "88f5ac307c1827b335d8b981c31262dc",
+        "byte_equal": true,
+        "foreground": [
+          3186,
+          4112
+        ],
+        "xor_pixels": 926,
+        "mask_dice": 0.8731159221704576,
+        "retained": [
+          "benign_433.png"
+        ]
+      }
+    ]
+  },
+  "sample": {
+    "original20": {
+      "images": 20,
+      "patients": 12,
+      "devices": {
+        "GE Logiq 7 @10-14MHz": 20
+      },
+      "BIRADS": {
+        "4": 20
+      },
+      "native_fraction": 0.062117934777286686,
+      "uniform_256": 0.06209564208984375
+    },
+    "full": {
+      "images": 376,
+      "patients": 212,
+      "devices": {
+        "GE Logiq 7 @10-14MHz": 192,
+        "GE Logiq 5 @10-12MHz": 145,
+        "Toshiba Aplio 300 @12-14 MHz": 33,
+        "U-Systems @10-14MHz": 6
+      },
+      "BIRADS": {
+        "4": 146,
+        "2": 111,
+        "3": 83,
+        "5": 36
+      },
+      "native_fraction": 0.08172287544319583,
+      "uniform_256": 0.08173423117779671
+    }
+  },
+  "image_means": {
+    "E3": {
+      "original20": {
+        "images": 20,
+        "patients": 12,
+        "epg_cls": 0.17394205109151914,
+        "cam_iou_cls": 0.25782810657966065,
+        "epg_seg": 0.7959955788266241,
+        "cam_iou_seg": 0.6139985880560122,
+        "lesion_area_frac": 0.06209564208984375,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8767118972206326,
+        "correct": 0.65,
+        "confidence": 0.6279646068811416,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 1,
+        "zero_overlap_seg": 0,
+        "epg_cls_over_uniform": 2.8011957882623904,
+        "frac_epg_cls_above_uniform": 0.9
+      },
+      "full": {
+        "images": 376,
+        "patients": 212,
+        "epg_cls": 0.1616584749033186,
+        "cam_iou_cls": 0.2190237872447618,
+        "epg_seg": 0.8834627778790075,
+        "cam_iou_seg": 0.6439719422859895,
+        "lesion_area_frac": 0.08173423117779671,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8847328228320861,
+        "correct": 0.8324468085106383,
+        "confidence": 0.6942969870337463,
+        "empty_predictions": 1,
+        "zero_overlap_cls": 63,
+        "zero_overlap_seg": 2,
+        "epg_cls_over_uniform": 1.97785520917989,
+        "frac_epg_cls_above_uniform": 0.7872340425531915
+      },
+      "remaining": {
+        "images": 356,
+        "patients": 201,
+        "epg_cls": 0.1609683863534197,
+        "cam_iou_cls": 0.21684376930459895,
+        "epg_seg": 0.8883766654662201,
+        "cam_iou_seg": 0.6456558385910445,
+        "lesion_area_frac": 0.08283752269959183,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8851834366304824,
+        "correct": 0.8426966292134831,
+        "confidence": 0.6980235252445668,
+        "empty_predictions": 1,
+        "zero_overlap_cls": 62,
+        "zero_overlap_seg": 2,
+        "epg_cls_over_uniform": 1.9431820400661601,
+        "frac_epg_cls_above_uniform": 0.7808988764044944
+      },
+      "quality_control": {
+        "checkpoint_epoch": 15,
+        "training_epochs": 15,
+        "fp32_roc_auc": 0.9075448560733187,
+        "fp32_f1": 0.7758007117437722,
+        "historical_amp": {
+          "roc_auc": 0.9075609913514908,
+          "dice": 0.8847387363408151,
+          "f1": 0.7758007117437722
+        }
+      }
+    },
+    "E6": {
+      "original20": {
+        "images": 20,
+        "patients": 12,
+        "epg_cls": 0.13336536046199698,
+        "cam_iou_cls": 0.09857579708820452,
+        "epg_seg": 0.6183513657131411,
+        "cam_iou_seg": 0.6232289940113587,
+        "lesion_area_frac": 0.06209564208984375,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8667303188081679,
+        "correct": 0.5,
+        "confidence": 0.650400397926569,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 6,
+        "zero_overlap_seg": 0,
+        "epg_cls_over_uniform": 2.147741064808314,
+        "frac_epg_cls_above_uniform": 0.6
+      },
+      "full": {
+        "images": 376,
+        "patients": 212,
+        "epg_cls": 0.13285801537730607,
+        "cam_iou_cls": 0.11286605002559452,
+        "epg_seg": 0.6217925844737893,
+        "cam_iou_seg": 0.6423505681773429,
+        "lesion_area_frac": 0.08173423117779671,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8847588255849929,
+        "correct": 0.8271276595744681,
+        "confidence": 0.7251073240768164,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 108,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 1.6254880417031101,
+        "frac_epg_cls_above_uniform": 0.5319148936170213
+      },
+      "remaining": {
+        "images": 356,
+        "patients": 201,
+        "epg_cls": 0.13282951284445826,
+        "cam_iou_cls": 0.1136688732243243,
+        "epg_seg": 0.6219859113704548,
+        "cam_iou_seg": 0.643424813917005,
+        "lesion_area_frac": 0.08283752269959183,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.885771663044365,
+        "correct": 0.8455056179775281,
+        "confidence": 0.7293043423998641,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 102,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 1.603494509682057,
+        "frac_epg_cls_above_uniform": 0.5280898876404494
+      },
+      "quality_control": {
+        "checkpoint_epoch": 14,
+        "training_epochs": 15,
+        "fp32_roc_auc": 0.924390086485091,
+        "fp32_f1": 0.7601476014760148,
+        "historical_amp": {
+          "roc_auc": 0.9243255453724023,
+          "dice": 0.8847614986407881,
+          "f1": 0.7601476014760148
+        }
+      }
+    }
+  },
+  "bootstrap": "E6 minus E3, image means, paired patient clusters, percentile 95%, 10000 draws, seed 20261215, no refitting",
+  "paired": {
+    "epg_cls": {
+      "delta": -0.028800459526012553,
+      "lo": -0.04028321649447106,
+      "hi": -0.017270078042899536,
+      "patient_equal_mean": -0.029401533456529634
+    },
+    "cam_iou_cls": {
+      "delta": -0.1061577372191673,
+      "lo": -0.12897533534905095,
+      "hi": -0.08423196428337713,
+      "patient_equal_mean": -0.10640317724268383
+    },
+    "epg_seg": {
+      "delta": -0.2616701934052183,
+      "lo": -0.29783655292252775,
+      "hi": -0.22620295212320188,
+      "patient_equal_mean": -0.26369040025182655
+    },
+    "cam_iou_seg": {
+      "delta": -0.0016213741086466258,
+      "lo": -0.009657096303897845,
+      "hi": 0.006566153451821356,
+      "patient_equal_mean": -0.0026644360123494375
+    }
+  },
+  "same_target": {
+    "both_benign": {
+      "E3": {
+        "images": 203,
+        "patients": 125,
+        "epg_cls": 0.06667772294229782,
+        "cam_iou_cls": 0.05086192753727865,
+        "epg_seg": 0.8996090773089307,
+        "cam_iou_seg": 0.6611547859204258,
+        "lesion_area_frac": 0.058725516784367306,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.9020139964686994,
+        "correct": 0.9507389162561576,
+        "confidence": 0.7404143639606208,
+        "empty_predictions": 1,
+        "zero_overlap_cls": 54,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 1.1354131320313452,
+        "frac_epg_cls_above_uniform": 0.6748768472906403
+      },
+      "E6": {
+        "images": 203,
+        "patients": 125,
+        "epg_cls": 0.045452251334675696,
+        "cam_iou_cls": 0.03127228050225069,
+        "epg_seg": 0.5074007660219566,
+        "cam_iou_seg": 0.6640623287854999,
+        "lesion_area_frac": 0.058725516784367306,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.9026450042737459,
+        "correct": 0.9507389162561576,
+        "confidence": 0.7881820216279458,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 89,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 0.7739778859941009,
+        "frac_epg_cls_above_uniform": 0.2660098522167488
+      },
+      "paired": {
+        "epg_cls": {
+          "delta": -0.021225471607622108,
+          "lo": -0.028368264749401923,
+          "hi": -0.014174050361906696,
+          "patient_equal_mean": -0.017657178053840022
+        },
+        "cam_iou_cls": {
+          "delta": -0.01958964703502796,
+          "lo": -0.0324275021423942,
+          "hi": -0.007236981778539735,
+          "patient_equal_mean": -0.014767226202394906
+        },
+        "epg_seg": {
+          "delta": -0.39220831128697414,
+          "lo": -0.43822713716891093,
+          "hi": -0.3449605911025688,
+          "patient_equal_mean": -0.3817802363174066
+        },
+        "cam_iou_seg": {
+          "delta": 0.0029075428650739686,
+          "lo": -0.00527265350933634,
+          "hi": 0.011787350808689784,
+          "patient_equal_mean": 0.0025374918715830477
+        }
+      }
+    },
+    "both_malignant": {
+      "E3": {
+        "images": 135,
+        "patients": 84,
+        "epg_cls": 0.30167534195757656,
+        "cam_iou_cls": 0.4700576788378865,
+        "epg_seg": 0.8797002004880242,
+        "cam_iou_seg": 0.6171453974580215,
+        "lesion_area_frac": 0.11618403682002315,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8656220187153666,
+        "correct": 0.7407407407407407,
+        "confidence": 0.6601145731078254,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 1,
+        "zero_overlap_seg": 0,
+        "epg_cls_over_uniform": 2.5965300416002233,
+        "frac_epg_cls_above_uniform": 0.9925925925925926
+      },
+      "E6": {
+        "images": 135,
+        "patients": 84,
+        "epg_cls": 0.269084682180968,
+        "cam_iou_cls": 0.2524252035704374,
+        "epg_seg": 0.7834314099890977,
+        "cam_iou_seg": 0.610534480616722,
+        "lesion_area_frac": 0.11618403682002315,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.864263267667471,
+        "correct": 0.7407407407407407,
+        "confidence": 0.6694086485438877,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 2,
+        "zero_overlap_seg": 0,
+        "epg_cls_over_uniform": 2.3160211122445173,
+        "frac_epg_cls_above_uniform": 0.9777777777777777
+      },
+      "paired": {
+        "epg_cls": {
+          "delta": -0.03259065977660858,
+          "lo": -0.05204415428691414,
+          "hi": -0.013924248256770872,
+          "patient_equal_mean": -0.03842309592998938
+        },
+        "cam_iou_cls": {
+          "delta": -0.21763247526744917,
+          "lo": -0.2585213420927873,
+          "hi": -0.17658961511975554,
+          "patient_equal_mean": -0.22278760877329865
+        },
+        "epg_seg": {
+          "delta": -0.09626879049892655,
+          "lo": -0.1300791117967009,
+          "hi": -0.06560845048100049,
+          "patient_equal_mean": -0.0994040887311689
+        },
+        "cam_iou_seg": {
+          "delta": -0.0066109168412994265,
+          "lo": -0.022928696632847752,
+          "hi": 0.010635837600749938,
+          "patient_equal_mean": -0.005299054242345396
+        }
+      }
+    },
+    "all_agree": {
+      "E3": {
+        "images": 338,
+        "patients": 201,
+        "epg_cls": 0.16053771870283814,
+        "cam_iou_cls": 0.21829218323426697,
+        "epg_seg": 0.8916573069810539,
+        "cam_iou_seg": 0.6435770715937258,
+        "lesion_area_frac": 0.08167492567434818,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8874787390820129,
+        "correct": 0.8668639053254438,
+        "confidence": 0.7083419622886463,
+        "empty_predictions": 1,
+        "zero_overlap_cls": 55,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 1.9655692047144226,
+        "frac_epg_cls_above_uniform": 0.8017751479289941
+      },
+      "E6": {
+        "images": 338,
+        "patients": 201,
+        "epg_cls": 0.13477289679103505,
+        "cam_iou_cls": 0.11960259001173355,
+        "epg_seg": 0.6176496918668207,
+        "cam_iou_seg": 0.6426828628009288,
+        "lesion_area_frac": 0.08167492567434818,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8873150207179852,
+        "correct": 0.8668639053254438,
+        "confidence": 0.7407429524967392,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 91,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 1.6501134917269162,
+        "frac_epg_cls_above_uniform": 0.5502958579881657
+      },
+      "paired": {
+        "epg_cls": {
+          "delta": -0.0257648219118031,
+          "lo": -0.034539472411927834,
+          "hi": -0.016933175499170148,
+          "patient_equal_mean": -0.025334028234888575
+        },
+        "cam_iou_cls": {
+          "delta": -0.09868959322253347,
+          "lo": -0.12133502280642623,
+          "hi": -0.07672949626129427,
+          "patient_equal_mean": -0.09610699814512486
+        },
+        "epg_seg": {
+          "delta": -0.2740076151142332,
+          "lo": -0.312580823584236,
+          "hi": -0.23574814446528794,
+          "patient_equal_mean": -0.27272428838434976
+        },
+        "cam_iou_seg": {
+          "delta": -0.0008942087927970619,
+          "lo": -0.00929765154847908,
+          "hi": 0.007734195686718771,
+          "patient_equal_mean": -0.002493966899636861
+        }
+      }
+    },
+    "disagree": {
+      "E3": {
+        "images": 38,
+        "patients": 34,
+        "epg_cls": 0.17162730637075033,
+        "cam_iou_cls": 0.22553121239074186,
+        "epg_seg": 0.8105745979713324,
+        "cam_iou_seg": 0.6474842131803352,
+        "lesion_area_frac": 0.08226173802425987,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8603086203985252,
+        "correct": 0.5263157894736842,
+        "confidence": 0.5693706281875309,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 8,
+        "zero_overlap_seg": 1,
+        "epg_cls_over_uniform": 2.0863564336573535,
+        "frac_epg_cls_above_uniform": 0.6578947368421053
+      },
+      "E6": {
+        "images": 38,
+        "patients": 34,
+        "epg_cls": 0.11582564911834838,
+        "cam_iou_cls": 0.05294629962256846,
+        "epg_seg": 0.6586425239778783,
+        "cam_iou_seg": 0.6393948949465005,
+        "lesion_area_frac": 0.08226173802425987,
+        "all_zero_cam_cls": 0.0,
+        "all_zero_cam_seg": 0.0,
+        "dice": 0.8620221425599559,
+        "correct": 0.47368421052631576,
+        "confidence": 0.5860325239206615,
+        "empty_predictions": 0,
+        "zero_overlap_cls": 17,
+        "zero_overlap_seg": 0,
+        "epg_cls_over_uniform": 1.4080136391500766,
+        "frac_epg_cls_above_uniform": 0.3684210526315789
+      },
+      "paired": {
+        "epg_cls": {
+          "delta": -0.05580165725240191,
+          "lo": -0.13780763980603267,
+          "hi": 0.024874837319104857,
+          "patient_equal_mean": -0.05242308677857412
+        },
+        "cam_iou_cls": {
+          "delta": -0.17258491276817342,
+          "lo": -0.2723880077791704,
+          "hi": -0.07669049343026622,
+          "patient_equal_mean": -0.17052401767024922
+        },
+        "epg_seg": {
+          "delta": -0.1519320739934542,
+          "lo": -0.2272682287235992,
+          "hi": -0.08924482937247105,
+          "patient_equal_mean": -0.1667537674260379
+        },
+        "cam_iou_seg": {
+          "delta": -0.008089318233834852,
+          "lo": -0.03617041540105609,
+          "hi": 0.018072496717475486,
+          "patient_equal_mean": -0.01384093807360014
+        }
+      }
+    }
+  }
+}

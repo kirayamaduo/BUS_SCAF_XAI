@@ -1,0 +1,88 @@
+{
+  "E1": {
+    "task_mode": "seg",
+    "use_scaf": false,
+    "use_mask_pooling": false,
+    "total_params": 24438561,
+    "total_params_m": 24.439,
+    "scaf_params": 0,
+    "latency_ms": 4.82,
+    "peak_vram_mb": 234.3,
+    "cls_to_seg_grad_norm": 0.0,
+    "xai_check": {}
+  },
+  "E2": {
+    "task_mode": "cls",
+    "use_scaf": false,
+    "use_mask_pooling": false,
+    "total_params": 21350594,
+    "total_params_m": 21.351,
+    "scaf_params": 0,
+    "latency_ms": 3.41,
+    "peak_vram_mb": 204.2,
+    "cls_to_seg_grad_norm": 0.0,
+    "xai_check": {}
+  },
+  "E3": {
+    "task_mode": "joint",
+    "use_scaf": false,
+    "use_mask_pooling": false,
+    "total_params": 24504483,
+    "total_params_m": 24.504,
+    "scaf_params": 0,
+    "latency_ms": 4.39,
+    "peak_vram_mb": 454.6,
+    "cls_to_seg_grad_norm": 0.0,
+    "xai_check": {}
+  },
+  "E4": {
+    "task_mode": "joint",
+    "use_scaf": true,
+    "use_mask_pooling": false,
+    "total_params": 24517167,
+    "total_params_m": 24.517,
+    "scaf_params": 12684,
+    "latency_ms": 6.05,
+    "peak_vram_mb": 506.0,
+    "cls_to_seg_grad_norm": 0.0,
+    "xai_check": {}
+  },
+  "E5": {
+    "task_mode": "joint",
+    "use_scaf": false,
+    "use_mask_pooling": true,
+    "total_params": 24504483,
+    "total_params_m": 24.504,
+    "scaf_params": 0,
+    "latency_ms": 4.54,
+    "peak_vram_mb": 257.7,
+    "cls_to_seg_grad_norm": 0.005076,
+    "xai_check": {}
+  },
+  "E6": {
+    "task_mode": "joint",
+    "use_scaf": true,
+    "use_mask_pooling": true,
+    "total_params": 24517167,
+    "total_params_m": 24.517,
+    "scaf_params": 12684,
+    "latency_ms": 6.38,
+    "peak_vram_mb": 262.3,
+    "cls_to_seg_grad_norm": 0.015018,
+    "xai_check": {
+      "cam_cls_shape": [
+        256,
+        256
+      ],
+      "cam_seg_shape": [
+        256,
+        256
+      ],
+      "epg_cls_unit": 0.08304305664932642,
+      "del_ins_cls_unit": {
+        "deletion_auc": 0.9297166140399895,
+        "insertion_auc": 0.9142331423736323
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "BUS_BRA": {
+    "total_images": 1875,
+    "unique_patients": 1064,
+    "benign": 1268,
+    "malignant": 607,
+    "malignant_pct": 32.4,
+    "devices": {
+      "GE Logiq 7 @10-14MHz": 902,
+      "GE Logiq 5 @10-12MHz": 809,
+      "Toshiba Aplio 300 @12-14 MHz": 139,
+      "U-Systems @10-14MHz": 25
+    },
+    "birads": {
+      "2": 562,
+      "3": 463,
+      "4": 693,
+      "5": 157
+    },
+    "official_fold_patient_leakage": 0,
+    "used_official_5fold": true,
+    "final_patient_leakage": 0,
+    "empty_masks": 0,
+    "median_lesion_area_pct": 6.22,
+    "fold_distribution": {
+      "1": {
+        "n_images": 376,
+        "n_patients": 212,
+        "mal_pct": 32.4
+      },
+      "2": {
+        "n_images": 385,
+        "n_patients": 213,
+        "mal_pct": 32.5
+      },
+      "3": {
+        "n_images": 366,
+        "n_patients": 213,
+        "mal_pct": 32.8
+      },
+      "4": {
+        "n_images": 365,
+        "n_patients": 214,
+        "mal_pct": 32.6
+      },
+      "5": {
+        "n_images": 383,
+        "n_patients": 212,
+        "mal_pct": 31.6
+      }
+    }
+  },
+  "BUSI_External": {
+    "raw_files": 629,
+    "exact_duplicates_removed": 1,
+    "empty_masks_removed": 0,
+    "shape_mismatches": 0,
+    "eligible_images": 628,
+    "benign": 420,
+    "malignant": 208,
+    "malignant_pct": 33.1,
+    "median_lesion_area_pct": 5.76
+  }
+}
